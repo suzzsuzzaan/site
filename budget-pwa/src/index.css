@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App Shell basics */
+:root {
+	color-scheme: light dark;
+}
+
+html, body, #root {
+	height: 100%;
+}
+
+body {
+	@apply bg-white text-gray-900 dark:bg-gray-950 dark:text-gray-100 antialiased;
+}
+
+/* Smooth scroll */
+html {
+	scroll-behavior: smooth;
+}
+
+/**********************
+Components
+**********************/
+.container-px {
+	@apply px-4 sm:px-6 lg:px-8;
+}
+
+.card {
+	@apply rounded-xl shadow-soft bg-white/80 dark:bg-gray-900/60 backdrop-blur border border-black/5 dark:border-white/5;
+}
+
+.btn {
+	@apply inline-flex items-center gap-2 rounded-lg px-4 py-2 font-medium shadow-soft transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-500;
+}
+.btn-primary {
+	@apply bg-primary-600 text-white hover:bg-primary-500;
+}
+.btn-ghost {
+	@apply bg-transparent hover:bg-black/5 dark:hover:bg-white/5;
+}
+
+.badge {
+	@apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold bg-black/5 dark:bg-white/10;
+}
